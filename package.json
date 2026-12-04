@@ -3,7 +3,7 @@
   "private": true,
   "description": "Tooling for the Chiplab repo — currently just the Mintlify docs site under docs/.",
   "engines": {
-    "node": ">=20 <25"
+    "node": ">=20 <27"
   },
   "scripts": {
     "docs:dev": "cd docs && mint dev",
